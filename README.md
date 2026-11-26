@@ -1,5 +1,9 @@
 # 🧠 Website Summarizer using LLM
 
+## Project contribution
+
+Shows a practical LLM workflow for extracting web content and turning it into a concise, readable summary.
+
 ## Architecture
 
 ```mermaid
