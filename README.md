@@ -1,5 +1,15 @@
 # 🧠 Website Summarizer using LLM
 
+## Architecture
+
+```mermaid
+flowchart LR
+  U[Website URL] --> X[Content extraction]
+  X --> C[Cleaning and chunking]
+  C --> L[LLM summarisation]
+  L --> O[Concise website summary]
+```
+
 A simple and effective tool to extract and summarize content from any web page using a Large Language Model (LLM).  
 Perfect for getting quick summaries of articles, blogs, research papers, and more.
 
