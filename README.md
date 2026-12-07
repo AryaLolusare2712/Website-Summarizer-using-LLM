@@ -1,3 +1,7 @@
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 # 🧠 Website Summarizer using LLM
 
 ## Project contribution
